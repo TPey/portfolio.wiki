@@ -1,4 +1,3 @@
-Welcome to the portfolio wiki!
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>Peyanan Traore</h1>
@@ -78,7 +77,7 @@ Visualisation | Power BI, Tableau, Grafana
 <p><a href="https://github.com/TPey/Agent-based-Models">Voir le projet sur GitHub</a></p>
 <hr>
 <h2>Réalisations professionnelles</h2>
-<h3>VALECO — Chef de projet Data Science &amp; IA</h3>
+<h3>VALECO | Chef de projet Data Science &amp; IA</h3>
 <p><em>IA générative, RAG, agents IA et MLOps</em></p>
 <ul>
 <li>Conception et pilotage d'assistants IA destinés aux collaborateurs</li>
@@ -88,7 +87,7 @@ Visualisation | Power BI, Tableau, Grafana
 <li>Gouvernance, sécurité et conformité RGPD</li>
 <li>Accompagnement des utilisateurs et conduite du changement</li>
 </ul>
-<h3>INSTANT SYSTEM — Data Science &amp; Intelligence Artificielle</h3>
+<h3>INSTANT SYSTEM | Data Science &amp; Intelligence Artificielle</h3>
 <p><em>Data Engineering, Machine Learning et GenAI</em></p>
 <ul>
 <li>Développement et optimisation de pipelines ETL</li>
@@ -98,7 +97,7 @@ Visualisation | Power BI, Tableau, Grafana
 <li>Fine-tuning de modèles Llama et expérimentation avec vLLM</li>
 <li>Pratiques MLOps et accompagnement des utilisateurs</li>
 </ul>
-<h3>BOUYGUES TELECOM — Analyste Data &amp; Process</h3>
+<h3>BOUYGUES TELECOM | Analyste Data &amp; Process</h3>
 <p><em>Data Engineering, ETL et supervision</em></p>
 <ul>
 <li>Conception et maintenance de flux de données critiques</li>
